@@ -31,7 +31,7 @@ export default function RootLayout({ children }) {
       >
         {children}
         <Script
-          src="https://umami.t31k.cloud/script.js"
+          src="https://stats.kaleidoscopical.com/script.js"
           data-website-id="6a3c11d8-2508-41bd-9bb5-28396e7f136a"
           strategy="afterInteractive"
         />
