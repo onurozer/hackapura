@@ -90,6 +90,13 @@ export default function Home() {
         <div className="container mx-auto">
           <div className="flex flex-wrap -m-1 md:-m-2">
             <div className="flex flex-wrap w-full md:w-1/2">
+              <div className="w-full sm:w-full p-1 md:p-2">
+                <img
+                  alt="gallery"
+                  className="block object-cover object-center w-full h-full rounded-lg"
+                  src="/meetups/meetup_15.webp"
+                />
+              </div>
               <div className="w-full sm:w-1/2 p-1 md:p-2">
                 <img
                   alt="gallery"
@@ -147,13 +154,6 @@ export default function Home() {
                 <img
                   alt="gallery"
                   className="block object-cover object-center w-full h-full rounded-lg"
-                  src="/meetups/meetup_8.webp"
-                />
-              </div>
-              <div className="w-full sm:w-1/3 p-1 md:p-2">
-                <img
-                  alt="gallery"
-                  className="block object-cover object-center w-full h-full rounded-lg"
                   src="/meetups/meetup_9.webp"
                 />
               </div>{" "}
@@ -162,13 +162,6 @@ export default function Home() {
                   alt="gallery"
                   className="block object-cover object-center w-full h-full rounded-lg"
                   src="/meetups/meetup_11.webp"
-                />
-              </div>
-              <div className="w-full sm:w-2/3 p-1 md:p-2">
-                <img
-                  alt="gallery"
-                  className="block object-cover object-center w-full h-full rounded-lg"
-                  src="/meetups/meetup_10.webp"
                 />
               </div>
               <div className="w-full sm:w-2/3 p-1 md:p-2">
