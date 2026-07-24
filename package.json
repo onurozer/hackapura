@@ -13,7 +13,8 @@
     "next": "15.5.16",
     "react": "^19",
     "react-dom": "^19",
-    "vaul": "^1.1.0"
+    "vaul": "^1.1.0",
+    "yet-another-react-lightbox": "^3.32.1"
   },
   "devDependencies": {
     "eslint": "^8",
