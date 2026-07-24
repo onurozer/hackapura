@@ -22,7 +22,7 @@ function LivePhotos() {
   if (photos && photos.length === 0) return null;
 
   return (
-    <div className="mb-6">
+    <div>
       <p className="mb-3 font-sourceCodePro text-sm text-gray-500">
         <span className="text-red-500">$</span> ls ./meetups --sort=newest{" "}
         <span className="text-red-500 animate-pulse">▊</span>
