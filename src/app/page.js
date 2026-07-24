@@ -107,8 +107,12 @@ export default function Home() {
         </Terminal>
       </section>
       <section className="relative z-10 w-full max-w-6xl">
-        <Terminal title="Past Meetups">
+        <Terminal title="Recent Meetups">
           <LivePhotos />
+        </Terminal>
+      </section>
+      <section className="relative z-10 mt-6 w-full max-w-6xl">
+        <Terminal title="Past Meetups">
           <div className="flex flex-wrap -m-1 md:-m-2">
             <div className="flex flex-wrap w-full md:w-1/2">
               <div className="w-full sm:w-full p-1 md:p-2">
@@ -183,20 +187,6 @@ export default function Home() {
                   alt="gallery"
                   className="block object-cover object-center w-full h-full"
                   src="/meetups/meetup_11.webp"
-                />
-              </div>
-              <div className="w-full sm:w-2/3 p-1 md:p-2">
-                <img
-                  alt="gallery"
-                  className="block object-cover object-center w-full h-full"
-                  src="/meetups/meetup_12.webp"
-                />
-              </div>
-              <div className="w-full sm:w-1/3 p-1 md:p-2">
-                <img
-                  alt="gallery"
-                  className="block object-cover object-center w-full h-full"
-                  src="/meetups/meetup_13.webp"
                 />
               </div>
             </div>
