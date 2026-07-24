@@ -31,7 +31,7 @@ function WhosComing() {
       ) : (
         <>{count} joining this Thursday</>
       )}
-      <span className="flex animate-pulse items-center gap-1.5 border border-red-600 bg-red-600/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-red-400 shadow-[0_0_10px_rgba(239,68,68,0.4)]">
+      <span className="flex animate-pulse-border items-center gap-1.5 border border-red-600 bg-red-600/20 px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-red-400 shadow-[0_0_10px_rgba(239,68,68,0.4)]">
         <span className="inline-block h-1.5 w-1.5 rounded-full bg-red-500" />
         Live
       </span>
