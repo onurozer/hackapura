@@ -12,7 +12,6 @@ export const faq = [
     answer: [
       "Not exactly.",
       "It’s a coworking session focused on productivity.",
-      "No product pitches, no distractions—just work.",
     ],
   },
   {
