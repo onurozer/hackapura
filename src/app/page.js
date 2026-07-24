@@ -34,7 +34,7 @@ export default function Home() {
               <span className="text-gray-600">#</span> hackapura
             </h2>
             <p className="mt-2 text-stone-300">
-              Weekly co-working for indie hackers in Singapore — every
+              Weekly co-working community for indie hackers in Singapore — every
               Thursday, 10am to 5pm.
             </p>
 
@@ -42,8 +42,8 @@ export default function Home() {
               <span className="text-gray-600">##</span> who we are
             </h3>
             <p className="mt-2 text-stone-300">
-              A community-run group of coders, designers, and hardware hackers
-              who build their own independent apps and startups. We are part of
+              A community-run group of coders, designers and makers who build
+              their own independent apps and startups full-time. We are part of
               the{" "}
               <a
                 className="underline text-blue-400"
@@ -68,7 +68,7 @@ export default function Home() {
                 </span>
               </li>
               <li>
-                <span className="text-gray-600">-</span> 13:00 — lunch together{" "}
+                <span className="text-gray-600">-</span> 12:30 — lunch together{" "}
                 <span className="text-gray-500">(optional)</span>
               </li>
               <li>
@@ -92,7 +92,7 @@ export default function Home() {
                 target="_blank"
                 className="border border-red-600 bg-red-600 px-5 py-2.5 text-sm font-bold uppercase tracking-wider text-white transition-colors hover:border-red-500 hover:bg-red-500"
               >
-                Luma Page
+                Follow on Luma
               </a>
               <a
                 href="https://t.me/+skyuk9q2DSU5OWFl"
